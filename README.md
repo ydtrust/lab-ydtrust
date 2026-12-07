@@ -14,7 +14,7 @@ flowchart LR
     Box --- FW01[FW01 - OPNsense<br/>10.0.0.254]
     FW01 --- DC01[DC01 - Windows Server 2025<br/>AD DS + DNS<br/>10.0.0.10]
     FW01 --- CLIENT01[CLIENT01 - Windows 11<br/>DHCP]
-    DC01 -. domaine ad.ydtrust.fr .- CLIENT01
+      DC01 -.-|"domaine ad.ydtrust.fr"| CLIENT01
 ```
 
 | Machine | Système | Rôle | IP |
