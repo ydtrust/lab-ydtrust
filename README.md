@@ -1,6 +1,6 @@
 # 🔐 Lab IAM – ydtrust
 
-Labo personnel pour préparer les certifications **Microsoft SC-300** (Identity and Access Administrator) puis **SC-500** (Cloud and AI Security Engineer).
+Labo personnel pour préparer les certifications **Microsoft SC-300** (Identity and Access Administrator)
 
 Objectif : reproduire un environnement d'entreprise hybride (Active Directory + Microsoft Entra ID) et le sécuriser, y compris pour les **identités des agents IA**.
 
